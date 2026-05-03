@@ -1,0 +1,1693 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Falcon+ Extintores - Serviços de proteção contra incêndio em Colombo e região. Recarga, venda, teste hidrostático e muito mais.">
+  <meta name="keywords" content="extintores colombo, recarga extintor curitiba, proteção incêndio, extintor abc, extintor bc, teste hidrostático">
+  <meta name="author" content="Falcon+ Extintores">
+  <title>Falcon+ Extintores | Proteção contra Incêndio em Colombo - PR</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Rajdhani:wght@400;500;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --red: #CC1F1F;
+      --red-dark: #991515;
+      --red-light: #E53030;
+      --red-glow: rgba(204, 31, 31, 0.3);
+      --black: #0A0A0A;
+      --black-mid: #111111;
+      --black-soft: #1A1A1A;
+      --black-card: #161616;
+      --white: #FFFFFF;
+      --white-dim: rgba(255,255,255,0.85);
+      --white-muted: rgba(255,255,255,0.5);
+      --gold: #C9A84C;
+      --gold-light: #E8C96A;
+      --border: rgba(255,255,255,0.06);
+      --header-h: 80px;
+    }
+
+    *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Rajdhani', sans-serif;
+      background: var(--black);
+      color: var(--white);
+      overflow-x: hidden;
+    }
+
+    /* ─── SCROLLBAR ─── */
+    ::-webkit-scrollbar { width: 5px; }
+    ::-webkit-scrollbar-track { background: var(--black); }
+    ::-webkit-scrollbar-thumb { background: var(--red); border-radius: 3px; }
+
+    /* ─── HEADER ─── */
+    header {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 1000;
+      height: var(--header-h);
+      background: rgba(10,10,10,0.92);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid rgba(204,31,31,0.15);
+      display: flex;
+      align-items: center;
+      padding: 0 40px;
+      transition: background 0.3s;
+    }
+
+    header.scrolled {
+      background: rgba(10,10,10,0.98);
+      border-bottom-color: rgba(204,31,31,0.35);
+    }
+
+    .header-inner {
+      max-width: 1280px;
+      width: 100%;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .logo-wrap {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      text-decoration: none;
+      flex-shrink: 0;
+    }
+
+    .logo-wrap img {
+      height: 52px;
+      width: 52px;
+      object-fit: contain;
+      filter: drop-shadow(0 0 10px rgba(204,31,31,0.4));
+    }
+
+    .logo-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1;
+    }
+
+    .logo-name {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 24px;
+      letter-spacing: 3px;
+      color: var(--white);
+    }
+
+    .logo-sub {
+      font-size: 10px;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      color: var(--red-light);
+      font-weight: 600;
+      margin-top: 2px;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    nav a {
+      font-family: 'Rajdhani', sans-serif;
+      font-weight: 600;
+      font-size: 14px;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: var(--white-muted);
+      text-decoration: none;
+      padding: 8px 14px;
+      border-radius: 4px;
+      transition: color 0.2s, background 0.2s;
+      position: relative;
+    }
+
+    nav a::after {
+      content: '';
+      position: absolute;
+      bottom: 4px; left: 14px; right: 14px;
+      height: 2px;
+      background: var(--red);
+      transform: scaleX(0);
+      transition: transform 0.3s;
+    }
+
+    nav a:hover { color: var(--white); }
+    nav a:hover::after { transform: scaleX(1); }
+
+    .btn-cta {
+      font-family: 'Rajdhani', sans-serif;
+      font-weight: 700;
+      font-size: 13px;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      background: var(--red);
+      color: #fff;
+      text-decoration: none;
+      padding: 10px 22px;
+      border-radius: 4px;
+      border: none;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: background 0.2s, transform 0.15s, box-shadow 0.2s;
+      white-space: nowrap;
+    }
+
+    .btn-cta:hover {
+      background: var(--red-light);
+      transform: translateY(-1px);
+      box-shadow: 0 6px 24px var(--red-glow);
+    }
+
+    .btn-cta:active { transform: translateY(0); }
+
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+      padding: 6px;
+      border: none;
+      background: none;
+    }
+
+    .hamburger span {
+      display: block;
+      width: 26px;
+      height: 2px;
+      background: var(--white);
+      border-radius: 2px;
+      transition: all 0.3s;
+    }
+
+    .hamburger.open span:nth-child(1) { transform: rotate(45deg) translate(5px, 5px); }
+    .hamburger.open span:nth-child(2) { opacity: 0; }
+    .hamburger.open span:nth-child(3) { transform: rotate(-45deg) translate(5px, -5px); }
+
+    /* ─── MOBILE NAV ─── */
+    .mobile-nav {
+      display: none;
+      position: fixed;
+      top: var(--header-h);
+      left: 0; right: 0;
+      background: rgba(10,10,10,0.98);
+      backdrop-filter: blur(16px);
+      border-bottom: 2px solid var(--red);
+      padding: 20px 24px 28px;
+      z-index: 999;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .mobile-nav.open { display: flex; }
+
+    .mobile-nav a {
+      font-family: 'Rajdhani', sans-serif;
+      font-weight: 600;
+      font-size: 16px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--white-dim);
+      text-decoration: none;
+      padding: 14px 0;
+      border-bottom: 1px solid var(--border);
+      transition: color 0.2s;
+    }
+
+    .mobile-nav a:hover { color: var(--red-light); }
+
+    .mobile-nav .btn-cta { margin-top: 16px; justify-content: center; }
+
+    /* ─── HERO ─── */
+    #inicio {
+      min-height: 100vh;
+      position: relative;
+      display: flex;
+      align-items: center;
+      padding: calc(var(--header-h) + 40px) 40px 60px;
+      overflow: hidden;
+    }
+
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(135deg, rgba(10,10,10,0.97) 0%, rgba(10,10,10,0.8) 50%, rgba(20,5,5,0.92) 100%),
+        radial-gradient(ellipse at 70% 50%, rgba(204,31,31,0.12) 0%, transparent 65%);
+      z-index: 0;
+    }
+
+    .hero-grid {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(204,31,31,0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(204,31,31,0.04) 1px, transparent 1px);
+      background-size: 60px 60px;
+      z-index: 0;
+    }
+
+    .hero-particles {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      overflow: hidden;
+    }
+
+    .particle {
+      position: absolute;
+      width: 3px;
+      height: 3px;
+      background: var(--red);
+      border-radius: 50%;
+      opacity: 0;
+      animation: rise 6s infinite;
+    }
+
+    @keyframes rise {
+      0%   { transform: translateY(100%) scale(0); opacity: 0; }
+      20%  { opacity: 0.8; }
+      80%  { opacity: 0.4; }
+      100% { transform: translateY(-200px) scale(0.3); opacity: 0; }
+    }
+
+    .hero-inner {
+      max-width: 1280px;
+      width: 100%;
+      margin: 0 auto;
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(204,31,31,0.12);
+      border: 1px solid rgba(204,31,31,0.3);
+      border-radius: 100px;
+      padding: 6px 16px;
+      font-size: 11px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--red-light);
+      font-weight: 700;
+      margin-bottom: 24px;
+      animation: fadeUp 0.8s ease both;
+    }
+
+    .hero-badge::before {
+      content: '';
+      width: 6px; height: 6px;
+      background: var(--red-light);
+      border-radius: 50%;
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.5; transform: scale(0.7); }
+    }
+
+    .hero-title {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(42px, 6vw, 76px);
+      line-height: 0.95;
+      letter-spacing: 2px;
+      color: var(--white);
+      margin-bottom: 20px;
+      animation: fadeUp 0.9s 0.1s ease both;
+    }
+
+    .hero-title span {
+      color: var(--red-light);
+      display: block;
+    }
+
+    .hero-sub {
+      font-size: 18px;
+      line-height: 1.6;
+      color: var(--white-muted);
+      max-width: 480px;
+      margin-bottom: 40px;
+      font-weight: 400;
+      animation: fadeUp 1s 0.2s ease both;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      animation: fadeUp 1s 0.3s ease both;
+    }
+
+    .btn-outline {
+      font-family: 'Rajdhani', sans-serif;
+      font-weight: 700;
+      font-size: 13px;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      background: transparent;
+      color: var(--white-dim);
+      text-decoration: none;
+      padding: 10px 22px;
+      border-radius: 4px;
+      border: 1px solid rgba(255,255,255,0.2);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: border-color 0.2s, color 0.2s, background 0.2s;
+    }
+
+    .btn-outline:hover {
+      border-color: var(--red);
+      color: var(--white);
+      background: rgba(204,31,31,0.06);
+    }
+
+    .hero-stats {
+      display: flex;
+      gap: 32px;
+      margin-top: 48px;
+      padding-top: 32px;
+      border-top: 1px solid var(--border);
+      animation: fadeUp 1s 0.4s ease both;
+    }
+
+    .stat-item { text-align: left; }
+
+    .stat-num {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 42px;
+      color: var(--red-light);
+      line-height: 1;
+      letter-spacing: 1px;
+    }
+
+    .stat-label {
+      font-size: 12px;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: var(--white-muted);
+      margin-top: 4px;
+      font-weight: 600;
+    }
+
+    .hero-visual {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      animation: fadeIn 1.2s 0.3s ease both;
+    }
+
+    .hero-logo-ring {
+      position: relative;
+      width: 340px;
+      height: 340px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .hero-logo-ring::before,
+    .hero-logo-ring::after {
+      content: '';
+      position: absolute;
+      border-radius: 50%;
+      border: 1px solid rgba(204,31,31,0.2);
+    }
+
+    .hero-logo-ring::before {
+      inset: -20px;
+      animation: spin 15s linear infinite;
+      border-top-color: var(--red);
+      border-right-color: transparent;
+      border-bottom-color: transparent;
+    }
+
+    .hero-logo-ring::after {
+      inset: -40px;
+      animation: spin 25s linear infinite reverse;
+      border-top-color: transparent;
+      border-right-color: rgba(204,31,31,0.4);
+      border-bottom-color: transparent;
+    }
+
+    @keyframes spin { to { transform: rotate(360deg); } }
+
+    .hero-logo-inner {
+      width: 260px;
+      height: 260px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(204,31,31,0.08) 0%, rgba(10,10,10,0.8) 70%);
+      border: 1px solid rgba(204,31,31,0.15);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+
+    .hero-logo-inner img {
+      width: 180px;
+      height: 180px;
+      object-fit: contain;
+      filter: drop-shadow(0 0 30px rgba(204,31,31,0.6)) drop-shadow(0 0 60px rgba(204,31,31,0.2));
+      animation: float 4s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: scale(0.9); }
+      to { opacity: 1; transform: scale(1); }
+    }
+
+    /* ─── SECTION SHARED ─── */
+    section { padding: 100px 40px; }
+
+    .section-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 11px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--red-light);
+      font-weight: 700;
+      margin-bottom: 16px;
+    }
+
+    .section-label::before {
+      content: '';
+      width: 30px; height: 2px;
+      background: var(--red);
+    }
+
+    .section-title {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(34px, 4vw, 56px);
+      letter-spacing: 2px;
+      color: var(--white);
+      line-height: 1;
+      margin-bottom: 16px;
+    }
+
+    .section-desc {
+      font-size: 16px;
+      color: var(--white-muted);
+      max-width: 600px;
+      line-height: 1.7;
+      font-weight: 400;
+    }
+
+    .inner { max-width: 1280px; margin: 0 auto; }
+
+    /* ─── SERVIÇOS ─── */
+    #servicos { background: var(--black-mid); position: relative; overflow: hidden; }
+
+    #servicos::before {
+      content: '';
+      position: absolute;
+      top: -100px; right: -100px;
+      width: 500px; height: 500px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(204,31,31,0.06) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .services-header { margin-bottom: 60px; }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .service-card {
+      background: var(--black-card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 32px 28px;
+      position: relative;
+      overflow: hidden;
+      transition: transform 0.3s, border-color 0.3s, box-shadow 0.3s;
+      cursor: default;
+    }
+
+    .service-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--red), transparent);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.4s;
+    }
+
+    .service-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(204,31,31,0.25);
+      box-shadow: 0 12px 40px rgba(0,0,0,0.4), 0 0 20px rgba(204,31,31,0.05);
+    }
+
+    .service-card:hover::before { transform: scaleX(1); }
+
+    .service-icon {
+      width: 52px; height: 52px;
+      background: rgba(204,31,31,0.1);
+      border: 1px solid rgba(204,31,31,0.2);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 20px;
+      font-size: 22px;
+      transition: background 0.3s;
+    }
+
+    .service-card:hover .service-icon {
+      background: rgba(204,31,31,0.18);
+    }
+
+    .service-name {
+      font-family: 'Rajdhani', sans-serif;
+      font-weight: 700;
+      font-size: 18px;
+      letter-spacing: 0.5px;
+      color: var(--white);
+      margin-bottom: 8px;
+    }
+
+    .service-desc {
+      font-size: 14px;
+      color: var(--white-muted);
+      line-height: 1.6;
+      font-weight: 400;
+    }
+
+    .service-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 16px;
+    }
+
+    .tag {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      background: rgba(255,255,255,0.04);
+      border: 1px solid var(--border);
+      padding: 3px 10px;
+      border-radius: 100px;
+      color: var(--white-muted);
+    }
+
+    /* ─── DIFERENCIAIS ─── */
+    #diferenciais { background: var(--black); }
+
+    .dif-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 24px;
+      margin-top: 56px;
+    }
+
+    .dif-item {
+      text-align: center;
+      padding: 36px 24px;
+      background: var(--black-card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      transition: border-color 0.3s, transform 0.3s;
+    }
+
+    .dif-item:hover {
+      border-color: rgba(204,31,31,0.3);
+      transform: translateY(-3px);
+    }
+
+    .dif-icon {
+      font-size: 36px;
+      margin-bottom: 16px;
+      display: block;
+      filter: drop-shadow(0 0 8px rgba(204,31,31,0.4));
+    }
+
+    .dif-title {
+      font-family: 'Rajdhani', sans-serif;
+      font-weight: 700;
+      font-size: 16px;
+      letter-spacing: 0.5px;
+      color: var(--white);
+      margin-bottom: 8px;
+    }
+
+    .dif-desc {
+      font-size: 13px;
+      color: var(--white-muted);
+      line-height: 1.6;
+      font-weight: 400;
+    }
+
+    /* ─── SOBRE ─── */
+    #sobre {
+      background: var(--black-mid);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .sobre-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: center;
+    }
+
+    .sobre-visual {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .sobre-frame {
+      width: 100%;
+      max-width: 420px;
+      aspect-ratio: 1;
+      border-radius: 12px;
+      background: var(--black-card);
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .sobre-frame::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 30% 30%, rgba(204,31,31,0.08) 0%, transparent 60%);
+    }
+
+    .sobre-frame img {
+      width: 65%;
+      opacity: 0.9;
+      filter: drop-shadow(0 0 40px rgba(204,31,31,0.5));
+      position: relative;
+      z-index: 1;
+    }
+
+    .corner-decor {
+      position: absolute;
+      width: 40px; height: 40px;
+      border-color: var(--red);
+      border-style: solid;
+    }
+
+    .corner-decor.tl { top: -1px; left: -1px; border-width: 2px 0 0 2px; border-radius: 4px 0 0 0; }
+    .corner-decor.tr { top: -1px; right: -1px; border-width: 2px 2px 0 0; border-radius: 0 4px 0 0; }
+    .corner-decor.bl { bottom: -1px; left: -1px; border-width: 0 0 2px 2px; border-radius: 0 0 0 4px; }
+    .corner-decor.br { bottom: -1px; right: -1px; border-width: 0 2px 2px 0; border-radius: 0 0 4px 0; }
+
+    .sobre-content {}
+
+    .sobre-text {
+      font-size: 16px;
+      color: var(--white-muted);
+      line-height: 1.8;
+      font-weight: 400;
+      margin-bottom: 16px;
+    }
+
+    .sobre-text strong { color: var(--white); font-weight: 600; }
+
+    .sobre-values {
+      margin-top: 32px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .value-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+    }
+
+    .value-dot {
+      width: 8px; height: 8px;
+      border-radius: 50%;
+      background: var(--red);
+      margin-top: 6px;
+      flex-shrink: 0;
+      box-shadow: 0 0 8px var(--red-glow);
+    }
+
+    .value-text { font-size: 15px; color: var(--white-dim); line-height: 1.5; }
+    .value-text strong { color: var(--red-light); }
+
+    /* ─── CTA ─── */
+    #cta {
+      background: linear-gradient(135deg, var(--red-dark) 0%, #7a0000 50%, #3d0000 100%);
+      padding: 100px 40px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    #cta::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+      pointer-events: none;
+    }
+
+    .cta-inner {
+      position: relative;
+      z-index: 1;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    .cta-title {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(36px, 5vw, 64px);
+      letter-spacing: 2px;
+      color: #fff;
+      margin-bottom: 16px;
+      line-height: 1;
+    }
+
+    .cta-sub {
+      font-size: 18px;
+      color: rgba(255,255,255,0.75);
+      margin-bottom: 40px;
+      font-weight: 400;
+      line-height: 1.6;
+    }
+
+    .btn-cta-lg {
+      font-family: 'Rajdhani', sans-serif;
+      font-weight: 700;
+      font-size: 16px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      background: #fff;
+      color: var(--red-dark);
+      text-decoration: none;
+      padding: 16px 40px;
+      border-radius: 4px;
+      border: none;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      transition: background 0.2s, transform 0.15s, box-shadow 0.2s;
+    }
+
+    .btn-cta-lg:hover {
+      background: #f0f0f0;
+      transform: translateY(-2px);
+      box-shadow: 0 12px 40px rgba(0,0,0,0.3);
+    }
+
+    /* ─── CONTATO ─── */
+    #contato { background: var(--black); }
+
+    .contato-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.4fr;
+      gap: 60px;
+      margin-top: 60px;
+    }
+
+    .contato-info { display: flex; flex-direction: column; gap: 20px; }
+
+    .contato-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 18px;
+      padding: 22px;
+      background: var(--black-card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      transition: border-color 0.3s;
+    }
+
+    .contato-item:hover { border-color: rgba(204,31,31,0.25); }
+
+    .contato-icon {
+      width: 44px; height: 44px;
+      background: rgba(204,31,31,0.1);
+      border: 1px solid rgba(204,31,31,0.2);
+      border-radius: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      flex-shrink: 0;
+    }
+
+    .contato-details { flex: 1; }
+
+    .contato-label {
+      font-size: 11px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--red-light);
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .contato-value {
+      font-size: 16px;
+      color: var(--white-dim);
+      font-weight: 500;
+      line-height: 1.5;
+    }
+
+    .contato-value a {
+      color: inherit;
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+
+    .contato-value a:hover { color: var(--red-light); }
+
+    .map-wrap {
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      height: 100%;
+      min-height: 400px;
+    }
+
+    .map-wrap iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+      filter: grayscale(80%) invert(90%) hue-rotate(180deg);
+      opacity: 0.8;
+      min-height: 400px;
+    }
+
+    .whatsapp-btn-container {
+      margin-top: 28px;
+    }
+
+    .btn-whatsapp {
+      font-family: 'Rajdhani', sans-serif;
+      font-weight: 700;
+      font-size: 14px;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      background: #25D366;
+      color: #fff;
+      text-decoration: none;
+      padding: 14px 28px;
+      border-radius: 6px;
+      border: none;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      transition: background 0.2s, transform 0.15s, box-shadow 0.2s;
+      width: 100%;
+      justify-content: center;
+    }
+
+    .btn-whatsapp:hover {
+      background: #1ebe5d;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(37,211,102,0.25);
+    }
+
+    /* ─── FOOTER ─── */
+    footer {
+      background: var(--black-mid);
+      border-top: 1px solid var(--border);
+      padding: 60px 40px 30px;
+    }
+
+    .footer-inner {
+      max-width: 1280px;
+      margin: 0 auto;
+    }
+
+    .footer-top {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 40px;
+      padding-bottom: 48px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 28px;
+    }
+
+    .footer-brand .logo-name { font-size: 28px; }
+
+    .footer-desc {
+      font-size: 14px;
+      color: var(--white-muted);
+      line-height: 1.7;
+      margin-top: 14px;
+      font-weight: 400;
+      max-width: 280px;
+    }
+
+    .footer-col-title {
+      font-family: 'Rajdhani', sans-serif;
+      font-weight: 700;
+      font-size: 13px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--white);
+      margin-bottom: 18px;
+    }
+
+    .footer-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .footer-list li {
+      font-size: 14px;
+      color: var(--white-muted);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      line-height: 1.4;
+      font-weight: 400;
+    }
+
+    .footer-list li::before {
+      content: '—';
+      color: var(--red);
+      font-size: 10px;
+    }
+
+    .footer-list a {
+      color: inherit;
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+
+    .footer-list a:hover { color: var(--red-light); }
+
+    .footer-bottom {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .footer-copy {
+      font-size: 13px;
+      color: rgba(255,255,255,0.25);
+      font-weight: 400;
+    }
+
+    .footer-copy strong { color: var(--red-light); }
+
+    .footer-badge {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      color: rgba(255,255,255,0.2);
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    /* ─── FLOATING WHATSAPP ─── */
+    .float-wa {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      z-index: 900;
+      width: 60px;
+      height: 60px;
+      background: #25D366;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      box-shadow: 0 6px 24px rgba(37,211,102,0.4);
+      transition: transform 0.2s, box-shadow 0.2s;
+      animation: popIn 0.5s 1.5s ease both;
+    }
+
+    .float-wa:hover {
+      transform: scale(1.1);
+      box-shadow: 0 10px 36px rgba(37,211,102,0.5);
+    }
+
+    .float-wa svg { width: 30px; height: 30px; }
+
+    .float-wa-pulse {
+      position: absolute;
+      inset: -6px;
+      border-radius: 50%;
+      border: 2px solid #25D366;
+      opacity: 0;
+      animation: waPulse 2.5s infinite;
+    }
+
+    @keyframes waPulse {
+      0% { transform: scale(0.9); opacity: 0.7; }
+      100% { transform: scale(1.5); opacity: 0; }
+    }
+
+    @keyframes popIn {
+      from { transform: scale(0); opacity: 0; }
+      to { transform: scale(1); opacity: 1; }
+    }
+
+    /* ─── DIVIDER ─── */
+    .red-divider {
+      height: 3px;
+      background: linear-gradient(90deg, transparent, var(--red), transparent);
+      opacity: 0.4;
+    }
+
+    /* ─── SCROLL REVEAL ─── */
+    .reveal {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: none;
+    }
+
+    /* ─── RESPONSIVE ─── */
+    @media (max-width: 1024px) {
+      header { padding: 0 24px; }
+
+      .hero-inner {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 40px;
+      }
+
+      .hero-sub { margin: 0 auto 32px; }
+      .hero-actions { justify-content: center; }
+      .hero-stats { justify-content: center; }
+      .hero-visual { order: -1; }
+      .hero-logo-ring { width: 260px; height: 260px; }
+      .hero-logo-inner { width: 200px; height: 200px; }
+      .hero-logo-inner img { width: 140px; height: 140px; }
+
+      .sobre-grid { grid-template-columns: 1fr; gap: 40px; }
+      .sobre-visual { max-width: 360px; margin: 0 auto; }
+
+      .contato-grid { grid-template-columns: 1fr; }
+      .map-wrap { min-height: 320px; }
+
+      .footer-top { grid-template-columns: 1fr 1fr; }
+    }
+
+    @media (max-width: 768px) {
+      section { padding: 70px 24px; }
+      header { padding: 0 20px; }
+      nav { display: none; }
+      .hamburger { display: flex; }
+      .header-inner .btn-cta { display: none; }
+
+      .hero-stats { flex-wrap: wrap; justify-content: center; gap: 20px; }
+
+      .footer-top { grid-template-columns: 1fr; gap: 32px; }
+      .footer-bottom { flex-direction: column; align-items: flex-start; }
+
+      .dif-grid { grid-template-columns: 1fr 1fr; }
+    }
+
+    @media (max-width: 480px) {
+      .dif-grid { grid-template-columns: 1fr; }
+      .services-grid { grid-template-columns: 1fr; }
+      .hero-actions { flex-direction: column; align-items: center; }
+      .float-wa { width: 52px; height: 52px; bottom: 20px; right: 20px; }
+    }
+  </style>
+
+</head>
+<body>
+
+  <!-- ─── FLOATING WHATSAPP ─── -->
+
+  <a href="https://wa.me/5541988453662?text=Olá!%20Vim%20pelo%20site%20e%20gostaria%20de%20solicitar%20um%20orçamento." target="_blank" class="float-wa" aria-label="Falar no WhatsApp">
+    <div class="float-wa-pulse"></div>
+    <svg viewBox="0 0 24 24" fill="#fff" xmlns="http://www.w3.org/2000/svg">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.981.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+  </a>
+
+  <!-- ─── HEADER ─── -->
+
+  <header id="header">
+    <div class="header-inner">
+      <a href="#inicio" class="logo-wrap">
+        <img src="/IMG_0916.jpg">
+        <div class="logo-text">
+          <span class="logo-name">Falcon+</span>
+          <span class="logo-sub">Extintores</span>
+        </div>
+      </a>
+
+```
+  <nav>
+    <a href="#inicio">Início</a>
+    <a href="#servicos">Serviços</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#contato">Contato</a>
+  </nav>
+
+  <a href="https://wa.me/5541988453662?text=Olá!%20Vim%20pelo%20site%20e%20gostaria%20de%20solicitar%20um%20orçamento." target="_blank" class="btn-cta">
+    <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.981.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    Solicitar Orçamento
+  </a>
+
+  <button class="hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</div>
+```
+
+  </header>
+
+  <!-- ─── MOBILE NAV ─── -->
+
+  <div class="mobile-nav" id="mobileNav">
+    <a href="#inicio" onclick="closeMobileNav()">Início</a>
+    <a href="#servicos" onclick="closeMobileNav()">Serviços</a>
+    <a href="#sobre" onclick="closeMobileNav()">Sobre</a>
+    <a href="#contato" onclick="closeMobileNav()">Contato</a>
+    <a href="https://wa.me/5541988453662?text=Olá!%20Vim%20pelo%20site%20e%20gostaria%20de%20solicitar%20um%20orçamento." target="_blank" class="btn-cta">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.981.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      Solicitar Orçamento
+    </a>
+  </div>
+
+  <!-- ─── HERO ─── -->
+
+  <section id="inicio">
+    <div class="hero-bg"></div>
+    <div class="hero-grid"></div>
+    <div class="hero-particles" id="particles"></div>
+
+```
+<div class="hero-inner">
+  <div class="hero-content">
+    <div class="hero-badge">⚡ Colombo e Região</div>
+
+    <h1 class="hero-title">
+      Proteja seu<br>
+      <span>Patrimônio</span>
+      com quem entende
+    </h1>
+
+    <p class="hero-sub">
+      Extintores, recargas e serviços completos em Colombo e região. Equipamentos certificados e profissionais qualificados.
+    </p>
+
+    <div class="hero-actions">
+      <a href="https://wa.me/5541988453662?text=Olá!%20Vim%20pelo%20site%20e%20gostaria%20de%20solicitar%20um%20orçamento." target="_blank" class="btn-cta">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.981.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Solicitar Orçamento
+      </a>
+      <a href="#servicos" class="btn-outline">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        Ver Serviços
+      </a>
+    </div>
+
+    <div class="hero-stats">
+      <div class="stat-item">
+        <div class="stat-num">+500</div>
+        <div class="stat-label">Clientes Atendidos</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">100%</div>
+        <div class="stat-label">Certificado INMETRO</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">+10</div>
+        <div class="stat-label">Anos de Experiência</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-visual">
+    <div class="hero-logo-ring">
+      <div class="hero-logo-inner">
+        <img src="/IMG_0916.jpg" alt="Falcon+ Extintores">
+      </div>
+    </div>
+  </div>
+</div>
+```
+
+  </section>
+
+  <div class="red-divider"></div>
+
+  <!-- ─── SERVIÇOS ─── -->
+
+  <section id="servicos">
+    <div class="inner">
+      <div class="services-header reveal">
+        <div class="section-label">O que fazemos</div>
+        <h2 class="section-title">Nossos Serviços</h2>
+        <p class="section-desc">Soluções completas em proteção contra incêndio para sua empresa, comércio e residência. Todos os serviços com certificação e laudo técnico.</p>
+      </div>
+
+```
+  <div class="services-grid">
+
+    <div class="service-card reveal">
+      <div class="service-icon">🔥</div>
+      <div class="service-name">Recarga de Extintores</div>
+      <p class="service-desc">Recarga técnica e especializada com equipamentos homologados. Emissão de laudo e ART quando necessário.</p>
+      <div class="service-tags">
+        <span class="tag">BC 4kg</span>
+        <span class="tag">BC 6kg</span>
+        <span class="tag">ABC 4kg</span>
+        <span class="tag">ABC 6kg</span>
+        <span class="tag">CO² 6kg</span>
+        <span class="tag">AP 10L</span>
+      </div>
+    </div>
+
+    <div class="service-card reveal">
+      <div class="service-icon">🧯</div>
+      <div class="service-name">Venda de Extintores</div>
+      <p class="service-desc">Venda de extintores novos para todos os tipos de ambientes, incluindo extintores automotivos para seu veículo.</p>
+      <div class="service-tags">
+        <span class="tag">Comercial</span>
+        <span class="tag">Residencial</span>
+        <span class="tag">Automotivo</span>
+      </div>
+    </div>
+
+    <div class="service-card reveal">
+      <div class="service-icon">⚙️</div>
+      <div class="service-name">Teste Hidrostático</div>
+      <p class="service-desc">Teste de pressão e resistência dos cilindros conforme normas ABNT. Garantia de integridade e segurança do equipamento.</p>
+      <div class="service-tags">
+        <span class="tag">Norma ABNT</span>
+        <span class="tag">Laudo Técnico</span>
+      </div>
+    </div>
+
+    <div class="service-card reveal">
+      <div class="service-icon">🏠</div>
+      <div class="service-name">Abrigo para Extintor</div>
+      <p class="service-desc">Abrigos e suportes de parede para fixação e proteção dos extintores, em conformidade com as normas de segurança.</p>
+      <div class="service-tags">
+        <span class="tag">Parede</span>
+        <span class="tag">Piso</span>
+        <span class="tag">Conforme NR</span>
+      </div>
+    </div>
+
+    <div class="service-card reveal">
+      <div class="service-icon">🚨</div>
+      <div class="service-name">Sinalização de Emergência</div>
+      <p class="service-desc">Placas e sinalizações de rota de fuga, saída de emergência e localização de extintores. Fotoluminescentes e em conformidade com a ABNT.</p>
+      <div class="service-tags">
+        <span class="tag">Fotoluminescente</span>
+        <span class="tag">ABNT NBR 13434</span>
+      </div>
+    </div>
+
+    <div class="service-card reveal">
+      <div class="service-icon">🔲</div>
+      <div class="service-name">Adesivos de Solo (E17)</div>
+      <p class="service-desc">Demarcação de piso para área de extintores seguindo a norma E17. Identificação clara e visível para atender à fiscalização.</p>
+      <div class="service-tags">
+        <span class="tag">Norma E17</span>
+        <span class="tag">Alta Durabilidade</span>
+      </div>
+    </div>
+
+    <div class="service-card reveal">
+      <div class="service-icon">💡</div>
+      <div class="service-name">Luminária de Emergência</div>
+      <p class="service-desc">Instalação e manutenção de luminárias de emergência autônomas. Funcionam sem energia elétrica para garantir rotas de fuga iluminadas.</p>
+      <div class="service-tags">
+        <span class="tag">Autônoma</span>
+        <span class="tag">LED</span>
+        <span class="tag">Bateria Interna</span>
+      </div>
+    </div>
+
+  </div>
+</div>
+```
+
+  </section>
+
+  <div class="red-divider"></div>
+
+  <!-- ─── DIFERENCIAIS ─── -->
+
+  <section id="diferenciais">
+    <div class="inner">
+      <div class="reveal" style="text-align:center; max-width:600px; margin:0 auto 16px;">
+        <div class="section-label" style="justify-content:center">Por que escolher a Falcon+</div>
+        <h2 class="section-title">Nossos Diferenciais</h2>
+        <p class="section-desc" style="margin:0 auto">Qualidade e confiança em cada atendimento. Veja o que nos diferencia da concorrência.</p>
+      </div>
+
+```
+  <div class="dif-grid">
+
+    <div class="dif-item reveal">
+      <span class="dif-icon">⚡</span>
+      <div class="dif-title">Atendimento Rápido</div>
+      <p class="dif-desc">Agilidade no atendimento para não deixar sua empresa sem proteção. Orçamento rápido e sem burocracia.</p>
+    </div>
+
+    <div class="dif-item reveal">
+      <span class="dif-icon">👷</span>
+      <div class="dif-title">Profissionais Qualificados</div>
+      <p class="dif-desc">Equipe treinada e certificada para realizar todos os serviços com segurança e precisão técnica.</p>
+    </div>
+
+    <div class="dif-item reveal">
+      <span class="dif-icon">✅</span>
+      <div class="dif-title">Equipamentos Certificados</div>
+      <p class="dif-desc">Todos os extintores e equipamentos seguem as normas ABNT e possuem certificação INMETRO.</p>
+    </div>
+
+    <div class="dif-item reveal">
+      <span class="dif-icon">🛡️</span>
+      <div class="dif-title">Segurança Garantida</div>
+      <p class="dif-desc">Laudos técnicos e documentação completa para sua empresa ficar em conformidade com os órgãos fiscalizadores.</p>
+    </div>
+
+    <div class="dif-item reveal">
+      <span class="dif-icon">📍</span>
+      <div class="dif-title">Colombo e Região</div>
+      <p class="dif-desc">Atendemos Colombo, Curitiba e toda a região metropolitana. Deslocamento rápido até você.</p>
+    </div>
+
+  </div>
+</div>
+```
+
+  </section>
+
+  <div class="red-divider"></div>
+
+  <!-- ─── SOBRE ─── -->
+
+  <section id="sobre">
+    <div class="inner">
+      <div class="sobre-grid">
+        <div class="sobre-visual reveal">
+          <div class="sobre-frame">
+            <div class="corner-decor tl"></div>
+            <div class="corner-decor tr"></div>
+            <div class="corner-decor bl"></div>
+            <div class="corner-decor br"></div>
+            <img src="/IMG_0916.jpg" alt="Falcon+ Extintores - Proteção contra incêndio">
+          </div>
+        </div>
+
+```
+    <div class="sobre-content reveal">
+      <div class="section-label">Quem somos</div>
+      <h2 class="section-title">Sobre a Falcon+</h2>
+
+      <p class="sobre-text">
+        A <strong>Falcon+ Extintores</strong> é uma empresa especializada em proteção contra incêndio, localizada em <strong>Colombo – PR</strong>. Nascemos com a missão de oferecer serviços de alta qualidade para garantir a segurança de vidas e patrimônios.
+      </p>
+
+      <p class="sobre-text">
+        Atendemos empresas, comércios e residências em Colombo e toda a região metropolitana de Curitiba, entregando soluções completas com profissionalismo, agilidade e compromisso com as normas vigentes.
+      </p>
+
+      <div class="sobre-values">
+        <div class="value-item">
+          <div class="value-dot"></div>
+          <p class="value-text"><strong>Missão:</strong> Proteger vidas e patrimônios através de serviços e equipamentos de qualidade, garantindo que nossos clientes estejam sempre em conformidade e seguros.</p>
+        </div>
+        <div class="value-item">
+          <div class="value-dot"></div>
+          <p class="value-text"><strong>Compromisso:</strong> Transparência, qualidade técnica e atendimento personalizado em cada serviço prestado.</p>
+        </div>
+        <div class="value-item">
+          <div class="value-dot"></div>
+          <p class="value-text"><strong>Valores:</strong> Ética, responsabilidade e dedicação à segurança de cada cliente.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+```
+
+  </section>
+
+  <div class="red-divider"></div>
+
+  <!-- ─── CTA ─── -->
+
+  <section id="cta">
+    <div class="cta-inner">
+      <h2 class="cta-title reveal">Precisa regularizar seus Extintores?</h2>
+      <p class="cta-sub reveal">Não deixe para depois. A segurança do seu negócio e da sua equipe é prioridade. Entre em contato agora e receba um orçamento gratuito.</p>
+      <a href="https://wa.me/5541988453662?text=Olá!%20Preciso%20regularizar%20meus%20extintores.%20Podem%20me%20ajudar?" target="_blank" class="btn-cta-lg reveal">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.981.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Falar no WhatsApp agora
+      </a>
+    </div>
+  </section>
+
+  <!-- ─── CONTATO ─── -->
+
+  <section id="contato">
+    <div class="inner">
+      <div class="reveal">
+        <div class="section-label">Fale conosco</div>
+        <h2 class="section-title">Contato</h2>
+        <p class="section-desc">Estamos prontos para atender você. Entre em contato pelo WhatsApp ou venha nos visitar.</p>
+      </div>
+
+```
+  <div class="contato-grid">
+    <div class="contato-info">
+
+      <a href="tel:+5541988453662" class="contato-item reveal" style="text-decoration:none">
+        <div class="contato-icon">📞</div>
+        <div class="contato-details">
+          <div class="contato-label">Telefone / WhatsApp</div>
+          <div class="contato-value">(41) 98845-3662</div>
+        </div>
+      </a>
+
+      <div class="contato-item reveal">
+        <div class="contato-icon">📍</div>
+        <div class="contato-details">
+          <div class="contato-label">Endereço</div>
+          <div class="contato-value">R. Genésio Moreschi, 510<br>Guaraituba — Colombo, PR</div>
+        </div>
+      </div>
+
+      <div class="contato-item reveal">
+        <div class="contato-icon">🕐</div>
+        <div class="contato-details">
+          <div class="contato-label">Horário de Atendimento</div>
+          <div class="contato-value">Segunda a Sexta: 09h às 18h<br><span style="color: rgba(255,255,255,0.35); font-size:14px;">Sábado e Domingo: Fechado</span></div>
+        </div>
+      </div>
+
+      <div class="whatsapp-btn-container reveal">
+        <a href="https://wa.me/5541988453662?text=Olá!%20Vim%20pelo%20site%20e%20gostaria%20de%20mais%20informações." target="_blank" class="btn-whatsapp">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.981.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Abrir WhatsApp
+        </a>
+      </div>
+
+    </div>
+
+    <div class="map-wrap reveal">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3601.7034569946596!2d-49.21804902393736!3d-25.283736577682876!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94dcf9ab06e851f7%3A0x1d3d0c8e6e6e9f3a!2sR.%20Gen%C3%A9sio%20Moreschi%2C%20510%20-%20Guaraituba%2C%20Colombo%20-%20PR%2C%2083423-000!5e0!3m2!1spt-BR!2sbr!4v1700000000000!5m2!1spt-BR!2sbr"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        title="Localização Falcon+ Extintores">
+      </iframe>
+    </div>
+  </div>
+</div>
+```
+
+  </section>
+
+  <!-- ─── FOOTER ─── -->
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-top">
+
+```
+    <div class="footer-brand">
+      <a href="#inicio" class="logo-wrap" style="margin-bottom:0">
+        <img src="/IMG_0916.jpg">
+        <div class="logo-text">
+          <span class="logo-name">Falcon+</span>
+          <span class="logo-sub">Extintores</span>
+        </div>
+      </a>
+      <p class="footer-desc">Especialistas em proteção contra incêndio em Colombo e região. Segurança, qualidade e confiança em cada serviço.</p>
+    </div>
+
+    <div>
+      <div class="footer-col-title">Serviços</div>
+      <ul class="footer-list">
+        <li>Recarga de Extintores</li>
+        <li>Venda de Extintores</li>
+        <li>Teste Hidrostático</li>
+        <li>Abrigo para Extintor</li>
+        <li>Sinalização de Emergência</li>
+        <li>Luminária de Emergência</li>
+      </ul>
+    </div>
+
+    <div>
+      <div class="footer-col-title">Contato</div>
+      <ul class="footer-list">
+        <li><a href="tel:+5541988453662">(41) 98845-3662</a></li>
+        <li>R. Genésio Moreschi, 510</li>
+        <li>Guaraituba — Colombo, PR</li>
+        <li>Seg a Sex: 09h às 18h</li>
+      </ul>
+      <div style="margin-top:20px">
+        <a href="https://wa.me/5541988453662" target="_blank" class="btn-cta" style="font-size:12px;padding:9px 16px">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.981.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          WhatsApp
+        </a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p class="footer-copy">© 2025 <strong>Falcon+ Extintores</strong>. Todos os direitos reservados.</p>
+    <div class="footer-badge">
+      <span>🔴</span>
+      <span>Colombo — Paraná</span>
+    </div>
+  </div>
+</div>
+```
+
+  </footer>
+
+  <script>
+    // ─── PARTICLES ───
+    const container = document.getElementById('particles');
+    for (let i = 0; i < 20; i++) {
+      const p = document.createElement('div');
+      p.className = 'particle';
+      p.style.cssText = `
+        left: ${Math.random() * 100}%;
+        bottom: ${Math.random() * 30}%;
+        animation-delay: ${Math.random() * 6}s;
+        animation-duration: ${4 + Math.random() * 5}s;
+        width: ${1 + Math.random() * 3}px;
+        height: ${1 + Math.random() * 3}px;
+      `;
+      container.appendChild(p);
+    }
+
+    // ─── HEADER SCROLL ───
+    const header = document.getElementById('header');
+    window.addEventListener('scroll', () => {
+      header.classList.toggle('scrolled', window.scrollY > 50);
+    });
+
+    // ─── HAMBURGER ───
+    const hamburger = document.getElementById('hamburger');
+    const mobileNav = document.getElementById('mobileNav');
+
+    hamburger.addEventListener('click', () => {
+      hamburger.classList.toggle('open');
+      mobileNav.classList.toggle('open');
+    });
+
+    function closeMobileNav() {
+      hamburger.classList.remove('open');
+      mobileNav.classList.remove('open');
+    }
+
+    // ─── SCROLL REVEAL ───
+    const reveals = document.querySelectorAll('.reveal');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry, i) => {
+        if (entry.isIntersecting) {
+          setTimeout(() => {
+            entry.target.classList.add('visible');
+          }, (Array.from(reveals).indexOf(entry.target) % 4) * 80);
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+    reveals.forEach(el => observer.observe(el));
+
+    // ─── SMOOTH ANCHOR ───
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', e => {
+        const target = document.querySelector(a.getAttribute('href'));
+        if (target) {
+          e.preventDefault();
+          const offset = document.getElementById('header').offsetHeight;
+          window.scrollTo({ top: target.offsetTop - offset, behavior: 'smooth' });
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>
